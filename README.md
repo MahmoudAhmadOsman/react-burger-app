@@ -4,7 +4,6 @@ Welcome to the **VAST BURGERS** ReactJS project!
 This web application allows users to browse, explore, and order delicious burgers from the VAST BURGERS company. Built with modern front-end technologies, it delivers an interactive and visually appealing user experience.
 
 ---
-
 ## 🚀 Features
 
 - **Burger Listing** – Browse a variety of mouthwatering burgers.  
